@@ -1,13 +1,13 @@
 {
-    "version": "0.17.0",
+    "version": "0.18.0",
     "description": "Your personal context engine: bot-free local meeting notes, screen recall, dictation, autocomplete, and read-only MCP server.",
     "homepage": "https://www.lokalbot.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stevyhacker/LokalBot/releases/download/v0.17.0/LokalBot-0.17.0-windows-x86_64.zip",
-            "hash": "ec0de02d1c5b34c1475ac4b48ac34caf2d4ed978cf8a16c232a3fb6d9e74388f",
-            "extract_dir": "LokalBot-0.17.0-windows-x86_64"
+            "url": "https://github.com/stevyhacker/LokalBot/releases/download/v0.18.0/LokalBot-0.18.0-windows-x86_64.zip",
+            "hash": "1f123d7a86837a5f2156ac3a3b37915b03db694bd1ac424bd50c7fb0e6cf429a",
+            "extract_dir": "LokalBot-0.18.0-windows-x86_64"
         }
     },
     "bin": [
